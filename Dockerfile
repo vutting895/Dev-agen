@@ -25,7 +25,7 @@ RUN echo 'server { \
     \
     # Serve HTML files \
     location / { \
-        try_files $uri $uri/ /index.html =404; \
+        try_files $uri $uri/ /index.html; \
     } \
     \
     # Security headers \
